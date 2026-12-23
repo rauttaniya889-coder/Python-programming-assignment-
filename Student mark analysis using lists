@@ -1,0 +1,26 @@
+# Program to store names and marks of 10 students
+
+names = ["Amit", "Rahul", "Priya", "Sneha", "Riya",
+         "Karan", "Neha", "Rohan", "Pooja", "Anjali"]
+
+marks = [85, 78, 92, 65, 88, 72, 95, 60, 80, 75]
+
+# Calculate class average
+average = sum(marks) / len(marks)
+
+# Find topper and lowest scorer
+topper_index = marks.index(max(marks))
+lowest_index = marks.index(min(marks))
+
+# Count students scoring above average
+above_average = 0
+
+for mark in marks:
+    if mark > average:
+        above_average += 1
+
+# Display results
+print("Topper:", names[topper_index], "-", marks[topper_index])
+print("Lowest Scorer:", names[lowest_index], "-", marks[lowest_index])
+print("Class Average:", average)
+print("Students scoring above average:", above_average)
